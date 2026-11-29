@@ -13,17 +13,17 @@ const About = () => {
             <div>
                 <H3 className={styles.heading}>ABOUT ME</H3>
                 <p>
-                    I'm a Software Development Educator and Full Stack Developer
-                    with a passion for building modern web applications and
-                    helping aspiring developers grow. I teach an intensive
-                    software development bootcamp, mentoring students through
-                    programming concepts, debugging, and real-world development
-                    practices.
+                    I'm a Full Stack Developer and Technical Trainer
+                    working across React, TypeScript, Node.js and AWS. I teach
+                    an intensive software development bootcamp, where I design
+                    curriculum, review code and guide students through
+                    debugging, testing and industry development practices.
                 </p>
                 <p>
-                    I'm now looking to take the next step in my career within
-                    the tech industry, where I can contribute to real-world
-                    products and continue growing alongside an experienced team.
+                    I'm looking for a software engineering role where I can
+                    build and maintain production software, contribute to
+                    technical decisions and keep growing as part of a
+                    collaborative engineering team.
                 </p>
             </div>
         </section>
